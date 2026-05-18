@@ -1,0 +1,37 @@
+# R-specific
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Data files (tidak diupload ke GitHub karena lisensi BPS)
+data/*.csv
+data/*.geojson
+data/*.shp
+data/*.dbf
+data/*.shx
+data/*.prj
+data/*.cpg
+
+# Tetapi sample data BOLEH dicommit
+!data/sample/data_panel_sample.csv
+!data/README.md
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# R output files
+*.pdf
+*.html
+Rplots.pdf
+
+# Shiny logs
+*.log
+rsconnect/
